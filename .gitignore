@@ -1,0 +1,10 @@
+jrms
+test_jrms
+*.o
+*.csv
+!data/sample_*.csv
+*.json
+data/bench/
+__pycache__/
+*.pyc
+.DS_Store

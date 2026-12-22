@@ -1,0 +1,15 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile with strict C++17 warnings & run unit tests
+        run: make all test
+      - name: Run sample matching & CSV verifier
+        run: |
+          make run
+          make verify
+      - name: Run synthetic 3-way benchmark
+        run: make bench BENCH_JOBS=200 BENCH_RESUMES=200
