@@ -1,5 +1,11 @@
 # JRMS — Zero-STL C++17 Job-Resume Matching & 3-Way Sort Benchmark
 
+
+<!-- gkh-badges -->
+[![CI](https://github.com/Zselyka/jrms-cpp17/actions/workflows/ci.yml/badge.svg)](https://github.com/Zselyka/jrms-cpp17/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/Zselyka/jrms-cpp17?style=flat-square&color=1F4E79)](https://github.com/Zselyka/jrms-cpp17/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-374151.svg?style=flat-square)](./LICENSE) ![C%2B%2B17](https://img.shields.io/badge/C%2B%2B17-Zero--STL%20%7C%20Rule--of--Five-00599C?style=flat-square) [![Writeup](https://img.shields.io/badge/Case%20Study-khgan.com-1F4E79?style=flat-square)](https://khgan.com/writing/zero-stl-cpp-cache-locality-matching/)
+
+> **Companion Technical Case Study**: [Zero-STL C++17 Cache Locality Benchmark Writeup](https://khgan.com/writing/zero-stl-cpp-cache-locality-matching/) · **Security Policy**: [`SECURITY.md`](./SECURITY.md)
+
 A standalone, zero-STL-container C++17 data structures and matching benchmark comparing memory layouts and algorithmic scaling across three identical-dataset sort configurations plus weighted bigram/unigram resume scoring.
 
 ## 3-Way Benchmark Architecture
